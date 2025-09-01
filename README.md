@@ -70,7 +70,7 @@ Built cross-platform apps with real-time database and authentication.
 ## 🌐 Connect with Me  
 
 - 📧 Email: [venkatagajapathirao100@gmail.com](mailto:venkatagajapathirao100@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/mvg-rao](#)  
+- 💼 LinkedIn: [linkedin.com/in/venkatagajapathirao/](https://www.linkedin.com/in/venkatagajapathirao/)  
 - 🐙 GitHub: [github.com/MVGRAO](https://github.com/MVGRAO)  
 - 🏆 LeetCode: [leetcode.com/MVGRAO](https://leetcode.com/MVGRAO/)  
 
